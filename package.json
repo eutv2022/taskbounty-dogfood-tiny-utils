@@ -1,0 +1,15 @@
+{
+  "name": "taskbounty-dogfood-tiny-utils",
+  "version": "0.1.0",
+  "description": "Small TypeScript utility library used as a TaskBounty Coverage Uplift dogfood subject. Intentionally low-coverage at ~30% to demonstrate a real lift to 80%.",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage --coverage.reporter=text-summary --coverage.include='src/**/*.ts' --coverage.exclude='src/**/*.test.ts'"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^2.0.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}
